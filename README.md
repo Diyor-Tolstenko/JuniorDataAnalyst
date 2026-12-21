@@ -49,6 +49,14 @@ I focus on connecting data work with business context: defining the question, pr
 
 Business question → data preparation → exploration → analysis → visualization → insight → action.
 
+## Certificates
+
+| Certificate | Issuing organization | Completed | Credit |
+|---|---|---|---|
+| [Business Analysis Foundations: Business Process Modeling](assets/certificates/Business_Analysis_Foundations_PMI.pdf) | Project Management Institute (PMI) | Dec 21, 2026 | 1.25 PDUs |
+| [Business Analysis Foundations: Business Process Modeling](assets/certificates/Business_Analysis_Foundations_IIBA.pdf) | International Institute of Business Analysis (IIBA) | Dec 21, 2026 | 1.25 CDUs |
+| [Data Quality: Measure, Improve, and Enforce Reliable Systems](assets/certificates/Data_Quality_NASBA.pdf) | National Association of State Boards of Accountancy (NASBA) | Dec 21, 2026 | 1.60 CPE |
+
 ## Образование и языки | Education & Languages
 
 - **International Digital University (IDU):** Data Science, current student

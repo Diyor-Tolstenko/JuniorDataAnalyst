@@ -49,6 +49,14 @@
 
 Бизнес-вопрос → подготовка данных → исследование → анализ → визуализация → вывод → действие.
 
+## Сертификаты
+
+| Сертификат | Организация | Дата | Кредиты |
+|---|---|---|---|
+| [Business Analysis Foundations: Business Process Modeling](assets/certificates/Business_Analysis_Foundations_PMI.pdf) | Project Management Institute (PMI) | 21 декабря 2026 | 1.25 PDUs |
+| [Business Analysis Foundations: Business Process Modeling](assets/certificates/Business_Analysis_Foundations_IIBA.pdf) | International Institute of Business Analysis (IIBA) | 21 декабря 2026 | 1.25 CDUs |
+| [Data Quality: Measure, Improve, and Enforce Reliable Systems](assets/certificates/Data_Quality_NASBA.pdf) | National Association of State Boards of Accountancy (NASBA) | 21 декабря 2026 | 1.60 CPE |
+
 ## Образование и языки
 
 - **International Digital University (IDU):** Data Science, обучаюсь в настоящее время
