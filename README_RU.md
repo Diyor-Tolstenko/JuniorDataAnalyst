@@ -66,5 +66,5 @@
 ## Контакты
 
 - Telegram: [@deeorq](https://t.me/deeorq)
-- LinkedIn: Dior Tolstenko
+- LinkedIn: [Diyor Tolstenko](https://www.linkedin.com/in/diyor-tolstenko-3507a8433/)
 - Email: [diortolstenko@gmail.com](mailto:diortolstenko@gmail.com)
