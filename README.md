@@ -1,71 +1,15 @@
-Diyor Tolstenko Normamatovich
-Data Analyst + AI-Assisted Analytics
-I am a Junior Data Analyst focused on turning raw data into clear business insights and practical decisions. I combine data analysis, business logic, visualization, and AI tools to solve analytical problems and help businesses better understand their data.
-Currently, I am studying Data Science at International Digital University (IDU) while developing my professional skills in Data Analytics, Business Analytics, and Artificial Intelligence.
- 
-⸻
-## My current projects:
+# Diyor Tolstenko — Data Analyst Portfolio
 
-HR-Analysis (https://github.com/Diyor-Tolstenko/JuniorDataAnalyst/blob/main/HR_Analysis.pdf) 
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
+[English](README.md) | [Русский](README_RU.md)
 
-MArketing + AI Analysis (https://github.com/Diyor-Tolstenko/JuniorDataAnalyst/blob/main/Marketing%20Data%20Analysis%20%2B%20AI.pdf)
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)/![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
+Junior Data Analyst and Data Science student at International Digital University (IDU). I use SQL, Python, spreadsheets, and BI tools to turn business questions into clear analysis and useful decisions.
 
-E-commerce Business Analysis (https://github.com/Diyor-Tolstenko/JuniorDataAnalyst/blob/main/e-commerceAnalysis.pdf) 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)/![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
+## Обо мне | About Me
 
-Bank Visual Analysis (https://github.com/Diyor-Tolstenko/JuniorDataAnalyst/blob/main/Visuals/BankAnalysisVisual.pdf) 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+I focus on connecting data work with business context: defining the question, preparing and exploring the data, communicating findings, and identifying practical next steps. I also use AI tools to support research and analysis, while validating conclusions against the data.
 
-E-Commerce Sales Visual Analysis (https://github.com/Diyor-Tolstenko/JuniorDataAnalyst/blob/main/Visuals/e-commerceSalesVisual.pdf) 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+## Стек технологий | Tech Stack
 
-##
-
-
-
-What I Can Do for Your Business
-Analyze business and operational data
-Identify trends, patterns, anomalies, and key business drivers
-Build analytical dashboards and reports
-Transform raw data into actionable business insights
-Answer business questions using SQL and Python
-Analyze sales, customers, products, employees, and business processes
-Define and track KPIs
-Perform exploratory data analysis
-Clean, transform, and prepare datasets
-Create data visualizations for decision-making
-Apply business logic to interpret analytical results
-Support data-driven decision-making
-Use AI tools to accelerate research, analysis, documentation, and problem solving
-My approach is not only to find what happened, but also to understand why it happened and what the business can do about it.
- 
-⸻
- 
-Education
-International Digital University (IDU)
-Data Science — Current Student
- 
-⸻
- 
-Courses & Certifications
-ProWeb — Data Analytics / IT
-MAAB Academy — Data Analytics
-Alif Academy — Data Analytics
-ProWeb Certificate — Certified
- 
-⸻
- 
-Languages
-Language Level
-Russian Native
-Uzbek Native
-English IELTS B2
- 
-⸻
- 
-Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
@@ -73,59 +17,46 @@ Tech Stack
 ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
- 
-⸻
- 
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?logo=openai&logoColor=white) /
-![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
-ChatGPT,
-Analytical problem solving,
-SQL assistance,
-Python assistance,
-Data analysis support,
-Business question formulation,
-Research,
-Documentation,
-Analytical brainstorming,
-Debugging,
-Data interpretation,
-Claude,
-Data analysis assistance,
-Large-context document analysis,
-SQL and Python assistance,
-Business research,
+## Проекты | Projects
 
-AI is used as an analytical productivity tool, while final conclusions and business decisions are based on data validation and human reasoning.
- 
-⸻
- 
-Analytical Approach
-Business Question → Data → Cleaning → Exploration → Analysis → Visualization → Insight → Business Action.
-I focus on connecting technical analysis with business context rather than producing charts without a clear purpose.
- 
-⸻
- 
-Portfolio
-My projects include:
-SQL Data Analysis,
-Python & Pandas Analysis,
-E-commerce Analysis,
-HR Analytics,
-Banking Data Visualization,
-Business Intelligence Dashboards,
-Power BI Reports,
-Business Insight Analysis,
- 
-⸻
- 
-Contact:
-Telegram - @deeorq |
-Linkedin - Dior Tolstenko |
-Email - diortolstenko@gmail.com |
+### HR Analysis
+- **Business question:** What workforce patterns can help guide HR decisions?
+- **Key takeaway:** Looking at workforce measures by employee and organizational segments gives HR a more useful basis for investigating risks and prioritizing action than relying on company-wide averages alone.
+- **Tools:** SQL
+- **Report:** [HR analysis (PDF)](projects/hr_analysis/hr_analysis.pdf)
 
-Diyor Tolstenko Normamatovich |
-Data Analyst | Data Science Student | AI-Assisted Analytics
-Documentation.
-Analytical reasoning.
-Problem decomposition.
+### Marketing Data Analysis + AI
+- **Business question:** How can marketing activity be assessed and communicated to support better decisions?
+- **Key takeaway:** Comparing campaign and channel performance can inform where to investigate and how to prioritize marketing effort; AI can speed up synthesis but does not replace checking the evidence.
+- **Tools:** Excel, AI-assisted analysis
+- **Report:** [Marketing analysis (PDF)](projects/marketing_ai_analysis/marketing_ai_analysis.pdf)
+
+### E-commerce Business Analysis
+- **Business question:** What can sales and customer data reveal about online-store performance?
+- **Key takeaway:** Reviewing orders, products, and customer behavior together helps frame practical opportunities to improve sales performance and the shopping experience.
+- **Tools:** Python, SQL
+- **Report:** [E-commerce analysis (PDF)](projects/ecommerce_analysis/ecommerce_analysis.pdf)
+- **Related visual:** [E-commerce sales visual (PDF)](assets/images/ecommerce_sales_visual.pdf)
+
+### Banking Data Visualization
+- **Business question:** How can banking data be made easier to explore and discuss?
+- **Key takeaway:** A focused visual summary makes key measures and comparisons easier to interpret and provides a starting point for follow-up questions.
+- **Tools:** Power BI
+- **Visual report:** [Bank analysis visual (PDF)](assets/images/bank_analysis_visual.pdf)
+
+## Подход | Approach
+
+Business question → data preparation → exploration → analysis → visualization → insight → action.
+
+## Образование и языки | Education & Languages
+
+- **International Digital University (IDU):** Data Science, current student
+- **Courses:** ProWeb (Data Analytics / IT), MAAB Academy (Data Analytics), Alif Academy (Data Analytics)
+- **Languages:** Russian (native), Uzbek (native), English (IELTS B2)
+
+## Контакты | Contact
+
+- Telegram: [@deeorq](https://t.me/deeorq)
+- LinkedIn: Dior Tolstenko
+- Email: [diortolstenko@gmail.com](mailto:diortolstenko@gmail.com)
