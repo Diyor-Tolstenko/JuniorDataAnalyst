@@ -56,6 +56,7 @@
 | [Business Analysis Foundations: Business Process Modeling](assets/certificates/Business_Analysis_Foundations_PMI.pdf) | Project Management Institute (PMI) | 21 декабря 2026 | 1.25 PDUs |
 | [Business Analysis Foundations: Business Process Modeling](assets/certificates/Business_Analysis_Foundations_IIBA.pdf) | International Institute of Business Analysis (IIBA) | 21 декабря 2026 | 1.25 CDUs |
 | [Data Quality: Measure, Improve, and Enforce Reliable Systems](assets/certificates/Data_Quality_NASBA.pdf) | National Association of State Boards of Accountancy (NASBA) | 21 декабря 2026 | 1.60 CPE |
+| [Certified Business Analysis Professional (CBAP) Cert Prep](assets/certificates/Certified_Business_Analysis_Professional_CBAP_Cert_Prep_IIBA.pdf) | International Institute of Business Analysis (IIBA) | 24 декабря 2026 | 1.00 CDU |
 
 ## Образование и языки
 
