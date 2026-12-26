@@ -20,18 +20,6 @@ I focus on connecting data work with business context: defining the question, pr
 
 ## Проекты | Projects
 
-### HR Analysis
-- **Business question:** What workforce patterns can help guide HR decisions?
-- **Key takeaway:** Looking at workforce measures by employee and organizational segments gives HR a more useful basis for investigating risks and prioritizing action than relying on company-wide averages alone.
-- **Tools:** SQL
-- **Report:** [HR analysis (PDF)](projects/hr_analysis/hr_analysis.pdf)
-
-### Marketing Data Analysis + AI
-- **Business question:** How can marketing activity be assessed and communicated to support better decisions?
-- **Key takeaway:** Comparing campaign and channel performance can inform where to investigate and how to prioritize marketing effort; AI can speed up synthesis but does not replace checking the evidence.
-- **Tools:** Excel, AI-assisted analysis
-- **Report:** [Marketing analysis (PDF)](projects/marketing_ai_analysis/marketing_ai_analysis.pdf)
-
 ### E-commerce Business Analysis
 - **Business question:** What can sales and customer data reveal about online-store performance?
 - **Key takeaway:** Reviewing orders, products, and customer behavior together helps frame practical opportunities to improve sales performance and the shopping experience.
