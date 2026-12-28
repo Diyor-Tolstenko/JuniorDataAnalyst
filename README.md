@@ -18,6 +18,23 @@ I focus on connecting data work with business context: defining the question, pr
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
 
+## Featured case | AgroTech dynamic markdown
+
+Business analysis of a supermarket workflow for reducing fresh-food waste: stakeholder interview, business rules, user scenarios, risk analysis, SQLite queries, BPMN diagrams, and a financial model.
+
+![Business Analysis](https://img.shields.io/badge/Business-Analysis-2563EB?logo=readthedocs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQL-SQLite-336791?logo=sqlite&logoColor=white)
+![Excel](https://img.shields.io/badge/Financial%20Model-Excel-217346?logo=microsoftexcel&logoColor=white)
+![BPMN](https://img.shields.io/badge/Process-BPMN-7C3AED)
+
+| Case metric | Result |
+|---|---:|
+| Potentially saved revenue | **10,538,700 UZS** |
+| Items protected by the cost-price floor | **21 of 24 SKUs** |
+| Critical stock at risk | **12 products · 3,850,000 UZS** |
+
+**Кейс на русском:** [AgroTech — динамическая уценка](projects/agrotech-analysis/README.md) · [Интервью](projects/agrotech-analysis/01-interview.md) · [Правила](projects/agrotech-analysis/02-business-rules.md) · [Сценарии](projects/agrotech-analysis/03-scenarios.md) · [Риски](projects/agrotech-analysis/04-scope-and-risks.md) · [SQL](projects/agrotech-analysis/05-sql-analytics.md) · [BPMN](projects/agrotech-analysis/06-bpmn-processes.md) · [Финансовая модель](projects/agrotech-analysis/07-financial-model.md)
+
 ## Проекты | Projects
 
 ### E-commerce Business Analysis
