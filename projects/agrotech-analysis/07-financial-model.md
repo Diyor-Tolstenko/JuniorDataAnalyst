@@ -1,5 +1,13 @@
 # 07 · Финансовая модель и эффект
 
+
+# Сухая таблица после SQL анализа:
+
+<img width="1213" height="587" alt="image" src="https://github.com/user-attachments/assets/4e755b9f-2521-43da-8a0b-f889ae07a3b3" />
+
+# Отчет-таблица после анализа SQL
+<img width="1280" height="396" alt="image" src="https://github.com/user-attachments/assets/beacf366-5b9a-46c2-a424-c9e47bb84bd7" />
+
 ## Логика расчёта
 
 Скидка определяется числом дней до окончания срока годности. Итоговая цена ограничивается закупочной стоимостью, а потенциальная выручка рассчитывается на остаток по каждой позиции.
@@ -26,13 +34,6 @@
 
 > [!TIP]
 > Срабатывание «Стоп-цены» на 21 из 24 позиций подчёркивает важность ограничения себестоимостью: глубокая скидка не должна автоматически превращаться в убыток.
-# Сухая таблица после SQL анализа:
-
-<img width="1213" height="587" alt="image" src="https://github.com/user-attachments/assets/4e755b9f-2521-43da-8a0b-f889ae07a3b3" />
-
-# Отчет-таблица после анализа SQL
-<img width="1280" height="396" alt="image" src="https://github.com/user-attachments/assets/beacf366-5b9a-46c2-a424-c9e47bb84bd7" />
-
 ---
 
 [⬅️ Предыдущий](06-bpmn-processes.md) | [📋 К оглавлению](README.md) | [Следующий ➡️](README.md)
