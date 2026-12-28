@@ -1,6 +1,6 @@
 # Диёр Толстенко — портфолио
 
-Студент Data Science в International Digital University (IDU). В портфолио представлены два самостоятельных направления: бизнес-анализ и аналитика данных.
+Студент **Digital Buiness Management** в International Digital University (IDU). В портфолио представлены два самостоятельных направления: бизнес-анализ и аналитика данных.
 
 ## 1. Business Analysis (Бизнес-анализ)
 
