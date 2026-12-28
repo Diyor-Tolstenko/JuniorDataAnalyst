@@ -31,8 +31,11 @@
   <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"></a>
 </p>
 
+**Анализ и моделирование:** Use Case, User Story, BPMN 2.0, UML, BRD/SRS и техническое задание.
 
-Основы Use Case, User Story, ТЗ, Методологии, Команда ПО.
+**API и интеграции:** REST API, JSON, HTTP методы GET/POST/PUT/PATCH/DELETE, Swagger/OpenAPI и Postman.
+
+**Работа с API:** анализ запросов и ответов, коды ошибок HTTP (2xx, 4xx, 5xx), OAuth 2.0/API Key, описание контрактов и сценариев интеграции.
 
 Студент **Digital Buiness Management** в International Digital University (IDU). 
 В портфолио представлены два самостоятельных направления: бизнес-анализ и аналитика данных.
