@@ -5,25 +5,30 @@
 
 Языки - Русский (С2), Узбекский (С2), Английский (B2) IELTS 
 
-Оброзование: Proweb Data Analytics (имеется сертификат)
+Образование: Proweb Data Analytics (имеется сертификат)
 
 Имеется технический бэкграунд Дата Аналитика. [SQL, Numpy, Pandas, PowerBI]
 
 Общий Технический стек: 
 
-markdown
+
 ## Tech Stack
 
 ![SQL](https://shields.io)
 ![DBeaver](https://shields.io)
 ![BPMN 2.0](https://shields.io)
 ![UML](https://shields.io)
+![draw.io](https://shields.io)
+![Confluence](https://shields.io)
+![Jira](https://shields.io)
+![Figma](https://shields.io)
 ![Excel](https://shields.io)
 ![Power BI](https://shields.io)
 ![Pandas](https://shields.io)
 ![NumPy](https://shields.io)
 
-Основы Use Case, User Story, ТЗ, Методалогии, Комманда ПО.
+
+Основы Use Case, User Story, ТЗ, Методологии, Команда ПО.
 
 Студент **Digital Buiness Management** в International Digital University (IDU). 
 В портфолио представлены два самостоятельных направления: бизнес-анализ и аналитика данных.
