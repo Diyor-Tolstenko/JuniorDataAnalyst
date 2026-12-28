@@ -18,73 +18,59 @@
 | Позиции с наценкой ниже 30% | **9** | Молочная продукция и охлаждённое мясо |
 | Диапазон наценки у этих позиций | **20,7–29,4%** | Нужна защита BR-02 от уценки ниже себестоимости |
 
-> [!IMPORTANT]
-> Приоритетный сценарий — быстро вывести критические остатки в распродажу, при этом для низкомаржинальных позиций применять BR-02.
+## Запросы к `products_stock`
 
-> [!WARNING]
-> В исходных материалах результаты представлены скриншотами. Ниже приведён иллюстративный SQL-шаблон: названия полей нужно сверить с фактической схемой `products_stock`.
-
-## Запросы для воспроизведения логики
-
-<details>
-<summary>Позиции со сроком годности в ближайшие 48 часов</summary>
+### Запрос 1. Товары, которые испортятся в ближайшие 2 дня
 
 ```sql
 SELECT
-    product_name,
-    category,
-    quantity,
-    expiry_date,
-    CAST(julianday(expiry_date) - julianday('now') AS INTEGER) AS days_to_expiry
+    sku_id,
+    product_name AS product,
+    stock_qty AS остаток_шт,
+    days_left AS дней_до_просрочки
 FROM products_stock
-WHERE date(expiry_date) BETWEEN date('now') AND date('now', '+2 days')
-ORDER BY expiry_date, quantity DESC;
+WHERE days_left <= 2;
 ```
 
-</details>
+**Скриншот результата:**
+<!-- Вставьте скриншот выполнения запроса 1 здесь. -->
 
-<details>
-<summary>Оценка закупочной стоимости критических остатков по категориям</summary>
+### Запрос 2. Расчёт потенциальных убытков при бездействии (по категориям и итог)
 
 ```sql
 SELECT
     category,
-    SUM(quantity) AS units_at_risk,
-    SUM(quantity * purchase_price) AS cost_at_risk
+    COUNT(*) AS items,
+    SUM(purchase_price * stock_qty) AS total_loss
 FROM products_stock
-WHERE date(expiry_date) BETWEEN date('now') AND date('now', '+2 days')
+WHERE days_left <= 2
 GROUP BY category
-ORDER BY cost_at_risk DESC;
+UNION ALL
+SELECT
+    'Итог',
+    COUNT(*),
+    SUM(purchase_price * stock_qty)
+FROM products_stock
+WHERE days_left <= 2;
 ```
 
-</details>
+**Скриншот результата:**
+<!-- Вставьте скриншот выполнения запроса 2 здесь. -->
 
-<details>
-<summary>Товары с наценкой ниже 30%</summary>
+### Запрос 3. Товары с наценкой ниже 30% (кандидаты под защиту «Стоп-цена»)
 
 ```sql
 SELECT
-    product_name,
+    sku_id,
     category,
-    purchase_price,
-    sale_price,
-    ROUND((sale_price - purchase_price) * 100.0 / purchase_price, 1) AS markup_pct
+    ROUND((retail_price - purchase_price) * 100.0 / purchase_price, 2) AS margin_percent
 FROM products_stock
-WHERE purchase_price > 0
-  AND (sale_price - purchase_price) * 100.0 / purchase_price < 30
-ORDER BY markup_pct;
+WHERE margin_percent < 30
+ORDER BY margin_percent DESC;
 ```
 
-</details>
-
-> [!WARNING]
-> ВСТАВИТЬ СКРИНШОТ: критические товары и остатки в ближайшие 48 часов
-
-> [!WARNING]
-> ВСТАВИТЬ СКРИНШОТ: закупочная стоимость остатков под риском по категориям
-
-> [!WARNING]
-> ВСТАВИТЬ СКРИНШОТ: позиции с наценкой ниже 30%
+**Скриншот результата:**
+<!-- Вставьте скриншот выполнения запроса 3 здесь. -->
 
 ---
 
