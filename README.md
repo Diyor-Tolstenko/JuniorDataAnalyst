@@ -7,6 +7,8 @@
 
 Оброзование: Proweb Data Analytics (имеется сертификат)
 
+Имеется технический бэкграунд Дата Аналитика. [SQL, Numpy, Pandas, PowerBI]
+
 Студент **Digital Buiness Management** в International Digital University (IDU). 
 В портфолио представлены два самостоятельных направления: бизнес-анализ и аналитика данных.
 
