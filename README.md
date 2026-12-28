@@ -14,18 +14,22 @@
 
 ## Tech Stack
 
-![SQL](https://shields.io)
-![DBeaver](https://shields.io)
-![BPMN 2.0](https://shields.io)
-![UML](https://shields.io)
-![draw.io](https://shields.io)
-![Confluence](https://shields.io)
-![Jira](https://shields.io)
-![Figma](https://shields.io)
-![Excel](https://shields.io)
-![Power BI](https://shields.io)
-![Pandas](https://shields.io)
-![NumPy](https://shields.io)
+<p align="center">
+  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"></a>
+  <a href="https://dbeaver.io/"><img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver"></a>
+  <a href="https://www.bpmn.org/"><img src="https://img.shields.io/badge/BPMN%202.0-ED1C24?style=for-the-badge&logoColor=white" alt="BPMN 2.0"></a>
+  <a href="https://www.uml.org/"><img src="https://img.shields.io/badge/UML-7A1FA2?style=for-the-badge&logoColor=white" alt="UML"></a>
+  <br>
+  <a href="https://app.diagrams.net/"><img src="https://img.shields.io/badge/draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="draw.io"></a>
+  <a href="https://www.atlassian.com/software/confluence"><img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence"></a>
+  <a href="https://www.atlassian.com/software/jira"><img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"></a>
+  <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"></a>
+  <br>
+  <a href="https://www.microsoft.com/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"></a>
+  <a href="https://powerbi.microsoft.com/"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"></a>
+  <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"></a>
+  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"></a>
+</p>
 
 
 Основы Use Case, User Story, ТЗ, Методологии, Команда ПО.
