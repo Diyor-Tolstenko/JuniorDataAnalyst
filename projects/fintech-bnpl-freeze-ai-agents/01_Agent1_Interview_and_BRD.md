@@ -1,10 +1,10 @@
 # Agent 1 — Interview and BRD
 
-**FinTech · Узбекистан · Бизнес-анализ и анализ данных**
+**FinTech - Узбекистан - Бизнес-анализ и анализ данных**
 
 **Роль:** Junior Business Analyst
 
-**Инструменты:** BRD, User Stories (Gherkin), Use Case, REST API, JSON, Mermaid, PostgreSQL, Excel / Google Sheets.
+**Инструменты:** BRD, User Stories (Gherkin), Use Case, REST API, JSON, Mermaid, PostgreSQL, Excel / Google Sheets, **5 Claude Agents**
 
 ## Кратко о проекте
 
