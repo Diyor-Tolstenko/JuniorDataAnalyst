@@ -462,6 +462,7 @@ sequenceDiagram
         end
     end
     deactivate B
+              
 ```
 
 ## Этап 5. Data Analytics и финансовая модель
