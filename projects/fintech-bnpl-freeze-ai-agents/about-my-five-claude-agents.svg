@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="676" height="191" viewBox="0 0 676 191" role="img" aria-labelledby="title">
+  <title id="title">Список пяти Claude-агентов</title>
+  <rect width="676" height="191" fill="#171717"/>
+  <g font-family="Arial, sans-serif">
+    <g fill="#202020">
+      <rect x="20" y="15" width="315" height="42" rx="10"/>
+      <rect x="344" y="15" width="315" height="42" rx="10"/>
+      <rect x="20" y="68" width="315" height="42" rx="10"/>
+      <rect x="344" y="68" width="315" height="42" rx="10"/>
+      <rect x="20" y="121" width="315" height="42" rx="10"/>
+    </g>
+    <g fill="#777">
+      <rect x="34" y="27" width="17" height="18" rx="4"/>
+      <rect x="358" y="27" width="17" height="18" rx="4"/>
+      <rect x="34" y="80" width="17" height="18" rx="4"/>
+      <rect x="358" y="80" width="17" height="18" rx="4"/>
+      <rect x="34" y="133" width="17" height="18" rx="4"/>
+    </g>
+    <g fill="#d0d0d0" font-size="9">
+      <text x="60" y="33">BA: Визуализатор/Художник Схем</text>
+      <text x="384" y="33">BA: Архитектор ТЗ и User Case/Stories</text>
+      <text x="60" y="86">BA: Интервьюер и сбор требований</text>
+      <text x="384" y="86">BA: Поиск Дыр и Рисков</text>
+      <text x="60" y="139">BA: Проектирование ИИ-фич</text>
+    </g>
+    <g fill="#888" font-size="8">
+      <text x="60" y="46">позавчера</text>
+      <text x="384" y="46">позавчера</text>
+      <text x="60" y="99">позавчера</text>
+      <text x="384" y="99">позавчера</text>
+      <text x="60" y="152">позавчера</text>
+    </g>
+    <g fill="#e1e1e1">
+      <path d="M317 24l2 5 5 .4-3.8 3.2 1.2 5-4.4-2.7-4.4 2.7 1.2-5-3.8-3.2 5-.4z"/>
+      <path d="M641 24l2 5 5 .4-3.8 3.2 1.2 5-4.4-2.7-4.4 2.7 1.2-5-3.8-3.2 5-.4z"/>
+      <path d="M317 77l2 5 5 .4-3.8 3.2 1.2 5-4.4-2.7-4.4 2.7 1.2-5-3.8-3.2 5-.4z"/>
+      <path d="M641 77l2 5 5 .4-3.8 3.2 1.2 5-4.4-2.7-4.4 2.7 1.2-5-3.8-3.2 5-.4z"/>
+      <path d="M317 130l2 5 5 .4-3.8 3.2 1.2 5-4.4-2.7-4.4 2.7 1.2-5-3.8-3.2 5-.4z"/>
+    </g>
+  </g>
+</svg>
