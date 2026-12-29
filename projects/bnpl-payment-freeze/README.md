@@ -502,33 +502,20 @@ sequenceDiagram
 #### Запрос 1. Воронка скоринга и причины отказа по приоритету
 
 ```sql
-WITH checked AS (
-  SELECT
-    contract_id,
-    CASE
-      WHEN COALESCE(overdue_days, 0) <> 0 THEN 'C1'
-      WHEN first_payment_status <> 'PAID' THEN 'C2'
-      WHEN total_amount > 3000000 THEN 'C3'
-      WHEN freeze_used_count <> 0 THEN 'C4'
-      WHEN hours_to_payment < 24 THEN 'TIMING_LESS_24H'
-      ELSE 'PASS'
-    END AS reason
-  FROM bnpl_contracts
-)
 SELECT
-  reason,
-  COUNT(*) AS contracts,
-  ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 1) AS share_pct
-FROM checked
-GROUP BY reason
-ORDER BY CASE reason
-           WHEN 'C1' THEN 1
-           WHEN 'C2' THEN 2
-           WHEN 'C3' THEN 3
-           WHEN 'C4' THEN 4
-           WHEN 'TIMING_LESS_24H' THEN 5
-           ELSE 6
-         END;
+  CASE
+    WHEN overdue_days > 0               THEN 'C1: Есть текущая просрочка'
+    WHEN first_payment_status <> 'PAID' THEN 'C2: Не оплачен 1-й взнос'
+    WHEN total_amount > 3000000         THEN 'C3: Сумма договора > 3 млн сум'
+    WHEN freeze_used_count > 0          THEN 'C4: Лимит заморозок исчерпан'
+    WHEN hours_to_payment < 24          THEN 'Тайминг: До списания < 24 часов'
+    ELSE 'PASS: Допущен к заморозке'
+  END AS scoring_result,
+  COUNT(*) AS contracts_count
+FROM bnpl_contracts
+GROUP BY scoring_result
+ORDER BY contracts_count DESC;
+
 ```
 
 Результат на синтетической выборке: C1 — 6 (15,0%), C2 — 4 (10,0%), C3 — 4 (10,0%), C4 — 3 (7,5%), тайминг — 5 (12,5%), `PASS` — 18 (45,0%).
@@ -536,23 +523,13 @@ ORDER BY CASE reason
 #### Запрос 2. Фактическая выручка от комиссий по активированным заморозкам
 
 ```sql
-WITH eligible AS (
-  SELECT
-    *,
-    GREATEST(25000, ROUND(next_payment_amount * 0.03)) AS commission
-  FROM bnpl_contracts
-  WHERE overdue_days = 0
-    AND first_payment_status = 'PAID'
-    AND total_amount <= 3000000
-    AND freeze_used_count = 0
-    AND hours_to_payment >= 24
-)
 SELECT
-  COUNT(*) AS activated_cnt,
-  SUM(commission) AS revenue_uzs,
-  ROUND(AVG(commission)) AS avg_commission_uzs
-FROM eligible
+  COUNT(*) AS activated_count,
+  SUM(GREATEST(25000, ROUND(next_payment_amount * 0.03))) AS total_revenue_uzs,
+  ROUND(AVG(GREATEST(25000, ROUND(next_payment_amount * 0.03)))) AS avg_commission_uzs
+FROM bnpl_contracts
 WHERE is_freeze_activated = 1;
+
 ```
 
 Результат на синтетической выборке: 3 активации (`C001`, `C004`, `C013`), выручка — 80 000 сум, средний чек — 26 667 сум.
@@ -560,26 +537,18 @@ WHERE is_freeze_activated = 1;
 #### Запрос 3. Когортное сравнение коротких просрочек за 30 дней после решения
 
 ```sql
-WITH eligible AS (
-  SELECT *
-  FROM bnpl_contracts
-  WHERE overdue_days = 0
-    AND first_payment_status = 'PAID'
-    AND total_amount <= 3000000
-    AND freeze_used_count = 0
-    AND hours_to_payment >= 24
-)
 SELECT
   is_freeze_activated,
-  COUNT(*) AS contracts,
-  COUNT(*) FILTER (WHERE overdue_days_30d BETWEEN 1 AND 5) AS short_overdue_cnt,
-  ROUND(
-    100.0 * COUNT(*) FILTER (WHERE overdue_days_30d BETWEEN 1 AND 5)
-    / COUNT(*),
-    1
-  ) AS short_overdue_pct
-FROM eligible
+  COUNT(*) AS total_contracts,
+  SUM(CASE WHEN overdue_days_30d BETWEEN 1 AND 5 THEN 1 ELSE 0 END) AS short_overdue_count
+FROM bnpl_contracts
+WHERE overdue_days = 0
+  AND first_payment_status = 'PAID'
+  AND total_amount <= 3000000
+  AND freeze_used_count = 0
+  AND hours_to_payment >= 24
 GROUP BY is_freeze_activated;
+
 ```
 
 Результат на синтетической выборке: среди активировавших заморозку доля коротких просрочек — 0%; среди не активировавших — 5 из 15 договоров (33,3%).
